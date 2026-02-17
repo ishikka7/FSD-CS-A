@@ -1,0 +1,19 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "description": "MY FIRST MERN PROJECT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": ["NodeJs", "Expressjs", "MongoDB"],
+  "author": "Ishika Chaudhary",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "devDependencies": {}
+  
+}
